@@ -1,2 +1,3 @@
+from string import ascii_uppercase
 
-LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'
+ALPHABET = list(ascii_uppercase)
