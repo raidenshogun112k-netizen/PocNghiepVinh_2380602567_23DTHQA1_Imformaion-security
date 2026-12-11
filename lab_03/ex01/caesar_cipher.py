@@ -1,7 +1,7 @@
 
 import sys
 from PyQt5.QtWidgets import QApplication, QMainWindow, QMessageBox
-from ui.caesar import Ui_Form
+from lab_03.ex01.ui.caesar import Ui_Form
 import requests
 
 
