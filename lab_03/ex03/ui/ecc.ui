@@ -36,6 +36,11 @@
       <height>20</height>
      </rect>
     </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
     <property name="text">
      <string>Generate Keys</string>
     </property>
@@ -49,6 +54,11 @@
       <height>17</height>
      </rect>
     </property>
+    <property name="font">
+     <font>
+      <pointsize>11</pointsize>
+     </font>
+    </property>
     <property name="text">
      <string>Sign</string>
     </property>
@@ -61,6 +71,11 @@
       <width>56</width>
       <height>17</height>
      </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>11</pointsize>
+     </font>
     </property>
     <property name="text">
      <string>Verify</string>
@@ -88,6 +103,11 @@
       <height>64</height>
      </rect>
     </property>
+    <property name="font">
+     <font>
+      <pointsize>24</pointsize>
+     </font>
+    </property>
    </widget>
    <widget class="QTextEdit" name="txt_sign">
     <property name="geometry">
@@ -97,6 +117,11 @@
       <width>161</width>
       <height>64</height>
      </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>24</pointsize>
+     </font>
     </property>
    </widget>
    <widget class="QLabel" name="label_3">
